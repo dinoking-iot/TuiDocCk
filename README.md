@@ -72,17 +72,4 @@ Tốc độ xử lý	Phụ thuộc mạng server đẩy về loa	Lõi Rust (NDK)
  
 4. Bấm "Tắt tối ưu pin cho app" ngay trên màn hình chính (chọn Không giới hạn) và khóa app trong danh sách đa nhiệm để máy không tự tắt app khi chạy nền.
 
-🛠️ Dành cho Developer (Build from Source)
 
-Dự án sử dụng kiến trúc lai Kotlin + Rust (JNI) cho hiệu năng tối đa và kích thước file cài đặt siêu gọn:
-
-```bash
-# 1. Biên dịch lõi Rust sang thư viện .so (aarch64 & armv7)
-bash build_rust.sh
-```
-
-# 2. Đóng gói và ký file APK Release
-```bash
-bash build_all.sh
-```
-Yêu cầu môi trường: JDK 17, Android SDK 33, NDK r25c, Rust toolchain (aarch64-linux-android, armv7-linux-androideabi), Gradle 7.6.1.
