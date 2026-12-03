@@ -63,6 +63,8 @@ Tốc độ xử lý	Phụ thuộc mạng server đẩy về loa	Lõi Rust (NDK)
 🚀 Cài đặt nhanh trong 60 giây
 
 1. Tải file tuidocCk.apk (v3.8) tại mục Releases. (Tạm tắt Play Protect 1 phút khi cài file APK ngoài, sau đó bật lại bình thường).
+ 
+   https://github.com/dinoking-iot/TuiDocCk/releases/tag/tuidocCK3.8
    
 2. Mở app \(\rightarrow \) Bấm Cấp quyền nghe thông báo và gạt bật cho TuiDocCk.
    
