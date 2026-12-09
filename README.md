@@ -12,7 +12,7 @@ TuiDocCk giải quyết triệt để chiêu trò này bằng bộ 3 lớp xác 
 
 • ⏰ Đọc kèm giờ thực tế trên máy thu ngân: Tự động chèn mốc thời gian thực tế lúc máy nhận thông báo (không lấy giờ trong nội dung tin nhắn để tránh bị lợi dụng tin nhắn cũ).
 
-	• Ví dụ thực tế: "Chào sếp, đã nhận 50.000 đồng, vào lúc 21 giờ 34 phút."
+	• Ví dụ thực tế: "Lọt mương té ao, đã nhận 50.000 đồng, vào lúc 21 giờ 34 phút."
 	
 	• Ví dụ thực tế: "Alibaba, đã nhận 50.000 đồng, vào lúc 22 giờ 34 phút."
 	
