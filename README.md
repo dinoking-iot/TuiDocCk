@@ -14,7 +14,7 @@ TuiDocCk giải quyết triệt để chiêu trò này bằng bộ 3 lớp xác 
 
 	• Ví dụ thực tế: "Chào sếp, đã nhận 50.000 đồng, vào lúc 21 giờ 34 phút."
 	
-	• Ví dụ thực tế: "A con ma, đã nhận 50.000 đồng, vào lúc 22 giờ 34 phút."
+	• Ví dụ thực tế: "Alibaba, đã nhận 50.000 đồng, vào lúc 22 giờ 34 phút."
 	
 	 • Ví dụ thực tế: "Chào sếp, đã nhận 50.000 đồng, vào lúc 21 giờ 34 phút."
 	 
