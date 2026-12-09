@@ -16,6 +16,14 @@ TuiDocCk giải quyết triệt để chiêu trò này bằng bộ 3 lớp xác 
 	
 	• Ví dụ thực tế: "A con ma, đã nhận 50.000 đồng, vào lúc 22 giờ 34 phút."
 	
+	 • Ví dụ thực tế: "Chào sếp, đã nhận 50.000 đồng, vào lúc 21 giờ 34 phút."
+	 
+	 • Ví dụ thực tế: "A con ma, đã nhận 50.000 đồng, vào lúc 22 giờ 34 phút."
+	 
+	 • Ví dụ thực tế: "Quỷ sứ, đã nhận 50.000 đồng, vào lúc 23 giờ 34 phút."
+	 
+	 • Ví dụ thực tế: "Trời đánh thánh đâm, đã nhận 50.000 đồng, vào lúc 23 giờ 35 phút."
+	
 	
 • 🎙️ Tùy chọn đa dạng giọng đọc tiếng Việt: Cho phép chọn trực tiếp các bộ giọng đọc (Nam/Nữ, giọng vùng miền) có sẵn trên hệ thống Android để âm thanh phát ra mang đặc trưng riêng của thiết bị tại quầy.
 
