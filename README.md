@@ -88,7 +88,7 @@ Bảo mật & Quyền riêng tư	Dữ liệu đi qua server trung gian	Không qu
 
 1. Tải file tuidocCk.apk tại mục Releases. (Tạm tắt Play Protect 1 phút khi cài file APK ngoài, sau đó bật lại bình thường).
 
-   https://github.com/dinoking-iot/TuiDocCk/releases/tag/tuidocCK3.9
+   https://github.com/dinoking-iot/TuiDocCk/releases/tag/tuidoc3.9.2
    
 2. Mở app \(\rightarrow \) Bấm Cấp quyền nghe thông báo và gạt bật cho TuiDocCk.
    
