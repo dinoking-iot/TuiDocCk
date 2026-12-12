@@ -59,6 +59,23 @@ Hỗ trợ ngân hàng & ví	Thường cố định 1 ngân hàng / 1 ví	40+ Ng
 
 Bảo mật & Quyền riêng tư	Dữ liệu đi qua server trung gian	Không quyền Internet — Không đọc SMS — 100% Offline trên máy
 
+Tính năng mới:
+ 
+- Spinner “Tiếng báo trước khi đọc tiền vào” với 5 lựa chọn:
+
+- Không dùng tiếng báo
+
+- Tò te (kèn 2 tông)
+
+- Keng keng (chuông cao)
+
+- Cồng cồng (trống thấp)
+
+- Ting tong (chuông đôi)
+
+- Chọn tiếng nào là phát thử ngay tiếng đó.
+
+- Khi có tiền VÀO (+), app phát tiếng báo trước, xong rồi đọc “Đã nhận … đồng”.
 
 🛡️ Điểm "ăn tiền" của kiến trúc TuiDocCk
 
