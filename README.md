@@ -86,7 +86,7 @@ Bảo mật & Quyền riêng tư	Dữ liệu đi qua server trung gian	Không qu
 
 2. Lõi phân tích viết bằng Rust cực kỳ thông minh:
    
-	• Đạt 21/21 bài test thực tế với các mẫu thông báo ngân hàng phức tạp nhất.
+	• Đạt 24/24 bài test thực tế với các mẫu thông báo ngân hàng phức tạp nhất.
 
 	• Không đọc nhầm: Tự động loại bỏ mã OTP, số tài khoản, năm trong ngày tháng, tin rác khuyến mãi, quảng cáo hạn mức tín dụng và hóa đơn nhắc nợ chưa thanh toán.
 
