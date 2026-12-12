@@ -27,6 +27,24 @@ TuiDocCk giải quyết triệt để chiêu trò này bằng bộ 3 lớp xác 
 	
 • 🎙️ Tùy chọn đa dạng giọng đọc tiếng Việt: Cho phép chọn trực tiếp các bộ giọng đọc (Nam/Nữ, giọng vùng miền) có sẵn trên hệ thống Android để âm thanh phát ra mang đặc trưng riêng của thiết bị tại quầy.
 
+Tính năng mới:
+ 
+- Spinner “Tiếng báo trước khi đọc tiền vào” với 5 lựa chọn:
+
+- Không dùng tiếng báo
+
+- Tò te (kèn 2 tông)
+
+- Keng keng (chuông cao)
+
+- Cồng cồng (trống thấp)
+
+- Ting tong (chuông đôi)
+
+- Chọn tiếng nào là phát thử ngay tiếng đó.
+
+- Khi có tiền VÀO (+), app phát tiếng báo trước, xong rồi đọc “Đã nhận … đồng”.
+  
 💸 Thực tế thị trường: Mua loa phần cứng tốn kém và rườm rà thế nào?
 
 Để sở hữu một chiếc "loa ting ting" thông thường đặt tại quầy, chủ cửa hàng thường phải chịu nhiều chi phí ẩn và điều kiện ràng buộc:
@@ -59,23 +77,6 @@ Hỗ trợ ngân hàng & ví	Thường cố định 1 ngân hàng / 1 ví	40+ Ng
 
 Bảo mật & Quyền riêng tư	Dữ liệu đi qua server trung gian	Không quyền Internet — Không đọc SMS — 100% Offline trên máy
 
-Tính năng mới:
- 
-- Spinner “Tiếng báo trước khi đọc tiền vào” với 5 lựa chọn:
-
-- Không dùng tiếng báo
-
-- Tò te (kèn 2 tông)
-
-- Keng keng (chuông cao)
-
-- Cồng cồng (trống thấp)
-
-- Ting tong (chuông đôi)
-
-- Chọn tiếng nào là phát thử ngay tiếng đó.
-
-- Khi có tiền VÀO (+), app phát tiếng báo trước, xong rồi đọc “Đã nhận … đồng”.
 
 🛡️ Điểm "ăn tiền" của kiến trúc TuiDocCk
 
