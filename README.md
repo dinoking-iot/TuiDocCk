@@ -119,3 +119,6 @@ Bảo mật & Quyền riêng tư	Dữ liệu đi qua server trung gian	Không qu
 	• Bật Đọc kèm giờ thực tế của máy và chọn Giọng đọc tiếng Việt ưng ý.
 
 5. Bấm "Tắt tối ưu pin cho app" (chọn Không giới hạn) và khóa app trong danh sách đa nhiệm để máy không tự tắt app khi chạy nền.
+
+![Mô tả ảnh](tuidocck1.png)
+![Mô tả ảnh](tuidocck2.png)
