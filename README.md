@@ -1,4 +1,4 @@
-🔊 TuiDocCk — Biến điện thoại cũ thành "Loa báo chuyển khoản" 0 đồng & Chống lừa đảo (Lõi Rust)
+# 🔊 TuiDocCk — Biến điện thoại cũ thành "Loa báo chuyển khoản" 0 đồng & Chống lừa đảo (Lõi Rust)
 
 Khách quét QR là đọc tiền ngay lập tức! Không tốn tiền mua loa, không phí duy trì hàng tháng, không chiết khấu phần trăm giao dịch, tích hợp mật mã giọng đọc chống khách bật loa giả, hoạt động 100% Offline bằng lõi Rust.
 
