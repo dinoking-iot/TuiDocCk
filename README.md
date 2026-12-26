@@ -2,11 +2,19 @@
 
 Khách quét QR là đọc tiền ngay lập tức! Không tốn tiền mua loa, không phí duy trì hàng tháng, không chiết khấu phần trăm giao dịch, tích hợp mật mã giọng đọc chống khách bật loa giả, hoạt động 100% Offline bằng lõi Rust.
 
+---
+
 🚨 Cảnh báo chiêu trò lừa đảo mới: Khách mang loa giả đến quán!
+
+---
 
 Gần đây xuất hiện thủ đoạn tinh vi nhắm vào các cửa hàng đông khách: kẻ gian không chuyển tiền thật mà giấu sẵn loa mini hoặc bật file ghi âm tiếng "Đã nhận thanh toán..." trên điện thoại cá nhân đúng lúc đưa màn hình bill giả cho thu ngân. Giữa lúc quán ồn ào, chủ quán nghe tiếng "ting ting" quen thuộc nên chủ quan giao hàng và mất trắng.
 
+---
+
 TuiDocCk giải quyết triệt để chiêu trò này bằng bộ 3 lớp xác thực âm thanh độc quyền:
+
+---
 
 • 🗣️ Lời đọc thêm cá nhân hóa (Mật mã của riêng quán): Cho phép chủ quán tự nhập câu chào/mật khẩu bất kỳ (ví dụ: "Chào sếp", "Quán Cô Ba xác nhận"...) và tùy chọn đọc TRƯỚC hoặc SAU số tiền. Kẻ gian không thể biết trước câu mật mã của quán để làm giả âm thanh.
 
@@ -27,8 +35,12 @@ TuiDocCk giải quyết triệt để chiêu trò này bằng bộ 3 lớp xác 
 	
 • 🎙️ Tùy chọn đa dạng giọng đọc tiếng Việt: Cho phép chọn trực tiếp các bộ giọng đọc (Nam/Nữ, giọng vùng miền) có sẵn trên hệ thống Android để âm thanh phát ra mang đặc trưng riêng của thiết bị tại quầy.
 
+---
+
 Tính năng mới:
- 
+
+---
+
 - Spinner “Tiếng báo trước khi đọc tiền vào” với 5 lựa chọn:
 
 - Không dùng tiếng báo
@@ -44,6 +56,8 @@ Tính năng mới:
 - Chọn tiếng nào là phát thử ngay tiếng đó.
 
 - Khi có tiền VÀO (+), app phát tiếng báo trước, xong rồi đọc “Đã nhận … đồng”.
+
+---
   
 💸 Thực tế thị trường: Mua loa phần cứng tốn kém và rườm rà thế nào?
 
@@ -59,24 +73,27 @@ Tính năng mới:
 
 • Bị trói buộc 1 tài khoản: Hầu hết loa chỉ gắn chết với 1 ngân hàng hoặc 1 ví cố định.
 
+---
+
 ⚡ Tại sao nên chọn TuiDocCk thay vì mua loa?
 
 Tận dụng ngay chiếc điện thoại Android đang dùng (hoặc một máy Android cũ kết nối loa Bluetooth tại quầy), TuiDocCk khắc phục toàn bộ nhược điểm trên:
 
-Tiêu chí so sánh	Loa thông báo phần cứng	TuiDocCk (Lõi Rust)
+Tiêu chí so sánh			Loa thông báo phần cứng							TuiDocCk (Lõi Rust)
 
-Chi phí thiết bị	300.000đ – 850.000đ (hoặc cọc)	0 đồng (Cài là chạy)
+Chi phí thiết bị			300.000đ – 850.000đ (hoặc cọc)					0 đồng (Cài là chạy)
 
-Phí duy trì / Chiết khấu	50k–99k/tháng hoặc 0,33%–0,88%/đơn	0 đồng trọn đời — Không chiết khấu
+Phí duy trì / Chiết khấu	50k–99k/tháng hoặc 0,33%–0,88%/đơn				0 đồng trọn đời — Không chiết khấu
 
-Chống lừa đảo loa giả	❌ Dễ bị làm giả tiếng đọc mặc định	✅ Tự đặt mật khẩu đọc + Giờ thực tế + Chọn giọng
+Chống lừa đảo loa giả		❌ Dễ bị làm giả tiếng đọc mặc định				✅ Tự đặt mật khẩu đọc + Giờ thực tế + Chọn giọng
 
-Điều kiện sử dụng	Cần đạt KPI giao dịch, đăng ký hồ sơ	Không điều kiện — Không cần đăng ký
+Điều kiện sử dụng			Cần đạt KPI giao dịch, đăng ký hồ sơ			Không điều kiện — Không cần đăng ký
 
-Hỗ trợ ngân hàng & ví	Thường cố định 1 ngân hàng / 1 ví	40+ Ngân hàng & Ví VN cùng lúc (VCB, MB, Tech, BIDV, MoMo, ZaloPay...)
+Hỗ trợ ngân hàng & ví		Thường cố định 1 ngân hàng / 1 ví				40+ Ngân hàng & Ví VN cùng lúc (VCB, MB, Tech, BIDV, MoMo, ZaloPay...)
 
-Bảo mật & Quyền riêng tư	Dữ liệu đi qua server trung gian	Không quyền Internet — Không đọc SMS — 100% Offline trên máy
+Bảo mật & Quyền riêng tư	Dữ liệu đi qua server trung gian				Không quyền Internet — Không đọc SMS — 100% Offline trên máy
 
+---
 
 🛡️ Điểm "ăn tiền" của kiến trúc TuiDocCk
 
@@ -102,7 +119,11 @@ Bảo mật & Quyền riêng tư	Dữ liệu đi qua server trung gian	Không qu
    
 	• Trang bị 4 lớp giữ tiến trình (Foreground Service, tự khởi động lại khi bị vuốt khỏi Recent, Watchdog đánh thức mỗi 4 phút xuyên qua chế độ Doze, và tự chạy lại sau khi khởi động nguồn).
 
+---
+
 🚀 Cài đặt & Thiết lập chống lừa đảo trong 60 giây
+
+---
 
 1. Tải file tuidocCk.apk tại mục Releases. (Tạm tắt Play Protect 1 phút khi cài file APK ngoài, sau đó bật lại bình thường).
 
