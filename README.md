@@ -79,19 +79,14 @@ Tính năng mới:
 
 Tận dụng ngay chiếc điện thoại Android đang dùng (hoặc một máy Android cũ kết nối loa Bluetooth tại quầy), TuiDocCk khắc phục toàn bộ nhược điểm trên:
 
-Tiêu chí so sánh			Loa thông báo phần cứng							TuiDocCk (Lõi Rust)
-
-Chi phí thiết bị			300.000đ – 850.000đ (hoặc cọc)					0 đồng (Cài là chạy)
-
-Phí duy trì / Chiết khấu	50k–99k/tháng hoặc 0,33%–0,88%/đơn				0 đồng trọn đời — Không chiết khấu
-
-Chống lừa đảo loa giả		❌ Dễ bị làm giả tiếng đọc mặc định				✅ Tự đặt mật khẩu đọc + Giờ thực tế + Chọn giọng
-
-Điều kiện sử dụng			Cần đạt KPI giao dịch, đăng ký hồ sơ			Không điều kiện — Không cần đăng ký
-
-Hỗ trợ ngân hàng & ví		Thường cố định 1 ngân hàng / 1 ví				40+ Ngân hàng & Ví VN cùng lúc (VCB, MB, Tech, BIDV, MoMo, ZaloPay...)
-
-Bảo mật & Quyền riêng tư	Dữ liệu đi qua server trung gian				Không quyền Internet — Không đọc SMS — 100% Offline trên máy
+|Tiêu chí so sánh			|Loa thông báo phần cứng						|TuiDocCk (Lõi Rust)
+| :--- 						| :---:											|---: 
+|Chi phí thiết bị			|300.000đ – 850.000đ (hoặc cọc)					|0 đồng (Cài là chạy)
+|Phí duy trì / Chiết khấu	|50k–99k/tháng hoặc 0,33%–0,88%/đơn				|0 đồng trọn đời — Không chiết khấu
+|Chống lừa đảo loa giả		|❌ Dễ bị làm giả tiếng đọc mặc định			|✅ Tự đặt mật khẩu đọc + Giờ thực tế + Chọn giọng
+|Điều kiện sử dụng			|Cần đạt KPI giao dịch, đăng ký hồ sơ			|Không điều kiện — Không cần đăng ký
+|Hỗ trợ ngân hàng & ví		|Thường cố định 1 ngân hàng / 1 ví				|40+ Ngân hàng & Ví VN cùng lúc (VCB, MB, Tech, BIDV, MoMo, ZaloPay...)
+|Bảo mật & Quyền riêng tư	|Dữ liệu đi qua server trung gian				|Không quyền Internet — Không đọc SMS — 100% Offline trên máy
 
 ---
 
