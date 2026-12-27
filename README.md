@@ -1,140 +1,84 @@
-# 🔊 TuiDocCk — Biến điện thoại cũ thành "Loa báo chuyển khoản" 0 đồng & Chống lừa đảo (Lõi Rust)
+<div align="center">
+  <h1>🔊 TuiDocCk</h1>
+  <p>
+    <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform" />
+    <img src="https://img.shields.io/badge/Core-Rust_%2B_TTS-DEA584?style=for-the-badge&logo=rust&logoColor=white" alt="Core" />
+    <img src="https://img.shields.io/badge/Version-v3.13.21-blue?style=for-the-badge" alt="Version" />
+    <img src="https://img.shields.io/badge/Banks-40%2B_VN_Banks_%26_Wallets-brightgreen?style=for-the-badge" alt="Banks" />
+    <img src="https://img.shields.io/badge/Privacy-100%25_Offline-orange?style=for-the-badge" alt="Privacy" />
+  </p>
+</div>
 
-> Khách quét QR là đọc tiền ngay lập tức! Không tốn tiền mua loa, không phí duy trì hàng tháng, không chiết khấu phần trăm giao dịch, tích hợp mật mã giọng đọc chống khách bật loa giả, hoạt động 100% Offline bằng lõi Rust.
+> **EN:** A zero-cost Android QR payment voice announcer powered by a Rust core that turns any spare phone into an anti-fraud soundbox—100% offline, zero monthly fees, and supporting 40+ Vietnamese banks and e-wallets.
 
----
-
-🚨 Cảnh báo chiêu trò lừa đảo mới: Khách mang loa giả đến quán!
-
----
-
-Gần đây xuất hiện thủ đoạn tinh vi nhắm vào các cửa hàng đông khách: kẻ gian không chuyển tiền thật mà giấu sẵn loa mini hoặc bật file ghi âm tiếng "Đã nhận thanh toán..." trên điện thoại cá nhân đúng lúc đưa màn hình bill giả cho thu ngân. Giữa lúc quán ồn ào, chủ quán nghe tiếng "ting ting" quen thuộc nên chủ quan giao hàng và mất trắng.
-
----
-
-TuiDocCk giải quyết triệt để chiêu trò này bằng bộ 3 lớp xác thực âm thanh độc quyền:
-
----
-
-• 🗣️ Lời đọc thêm cá nhân hóa (Mật mã của riêng quán): Cho phép chủ quán tự nhập câu chào/mật khẩu bất kỳ (ví dụ: "Chào sếp", "Quán Cô Ba xác nhận"...) và tùy chọn đọc TRƯỚC hoặc SAU số tiền. Kẻ gian không thể biết trước câu mật mã của quán để làm giả âm thanh.
-
-• ⏰ Đọc kèm giờ thực tế trên máy thu ngân: Tự động chèn mốc thời gian thực tế lúc máy nhận thông báo (không lấy giờ trong nội dung tin nhắn để tránh bị lợi dụng tin nhắn cũ).
-
-	• Ví dụ thực tế: "Lọt mương té ao, đã nhận 50.000 đồng, vào lúc 21 giờ 34 phút."
-	
-	• Ví dụ thực tế: "Alibaba, đã nhận 50.000 đồng, vào lúc 22 giờ 34 phút."
-	
-	• Ví dụ thực tế: "Chào sếp, đã nhận 50.000 đồng, vào lúc 21 giờ 34 phút."
-	 
-	• Ví dụ thực tế: "A con ma, đã nhận 50.000 đồng, vào lúc 22 giờ 34 phút."
-	 
-	• Ví dụ thực tế: "Quỷ sứ, đã nhận 50.000 đồng, vào lúc 23 giờ 34 phút."
-	 
-	• Ví dụ thực tế: "Trời đánh thánh đâm, đã nhận 50.000 đồng, vào lúc 23 giờ 35 phút."
-	
-	
-• 🎙️ Tùy chọn đa dạng giọng đọc tiếng Việt: Cho phép chọn trực tiếp các bộ giọng đọc (Nam/Nữ, giọng vùng miền) có sẵn trên hệ thống Android để âm thanh phát ra mang đặc trưng riêng của thiết bị tại quầy.
+> **VI:** Ứng dụng biến điện thoại Android thành loa thông báo chuyển khoản 0 đồng với lõi Rust siêu nhạy—chống giả mạo âm thanh, hoạt động 100% ngoại tuyến, không phí duy trì và hỗ trợ hơn 40 ngân hàng, ví điện tử Việt Nam.
 
 ---
 
-Tính năng mới:
+## 📱 Screenshots / Giao diện thực tế
+
+<p align="center">
+  <img src="./tuidocck1.png" width="300" alt="TuiDocCk Screenshot 1" />
+  &nbsp;&nbsp;&nbsp;&nbsp;
+  <img src="./tuidocck2.png" width="300" alt="TuiDocCk Screenshot 2" />
+</p>
 
 ---
 
-- Spinner “Tiếng báo trước khi đọc tiền vào” với 5 lựa chọn:
+## 📊 Technical Specs / Thông số kỹ thuật
 
-- Không dùng tiếng báo
-
-- Tò te (kèn 2 tông)
-
-- Keng keng (chuông cao)
-
-- Cồng cồng (trống thấp)
-
-- Ting tong (chuông đôi)
-
-- Chọn tiếng nào là phát thử ngay tiếng đó.
-
-- Khi có tiền VÀO (+), app phát tiếng báo trước, xong rồi đọc “Đã nhận … đồng”.
-
----
+- **Platform / Nền tảng:** Android (Phones & Spare Countertop Devices)
   
-💸 Thực tế thị trường: Mua loa phần cứng tốn kém và rườm rà thế nào?
+- **Core Engine / Lõi xử lý:** Native Rust Parser + Android System TTS
 
-Để sở hữu một chiếc "loa ting ting" thông thường đặt tại quầy, chủ cửa hàng thường phải chịu nhiều chi phí ẩn và điều kiện ràng buộc:
+- **Supported Banks / Ngân hàng hỗ trợ:** 40+ Vietnamese Banks & E-Wallets (VCB, MB, Techcombank, BIDV, MoMo, ZaloPay...)
 
-• Chi phí mua / đặt cọc thiết bị: Dao động từ 300.000đ – 850.000đ/loa (MoMo Soundbox, Tingbox, Tingee Box, VNPay Soundbox...).
+- **Network & Permissions / Quyền hạn:** Zero Internet & Zero SMS permissions (100% Offline)
 
-• Phí duy trì & cước viễn thông: Nhiều dòng loa thu phí dịch vụ 50.000đ – 99.000đ/tháng, tốn thêm tiền SIM 4G hoặc phụ thuộc Wi-Fi.
-
-• Phí chiết khấu trên từng đơn hàng: Một số thiết bị ví điện tử thu từ 0,33% – 0,88% mỗi giao dịch thành công.
-
-• Điều kiện "nhận loa 0đ" khắt khe: Các gói tặng loa miễn phí từ ngân hàng thường yêu cầu mở tài khoản hộ kinh doanh chuyên biệt, cam kết doanh số hoặc đạt từ 100 giao dịch/tháng trở lên, nếu không đạt sẽ bị thu hồi hoặc tính phí.
-
-• Bị trói buộc 1 tài khoản: Hầu hết loa chỉ gắn chết với 1 ngân hàng hoặc 1 ví cố định.
+- **Background Guard / Giữ chạy nền:** 4-Layer Persistence (Foreground Service + Auto-Restart + Doze Watchdog + Boot Receiver)
 
 ---
 
-⚡ Tại sao nên chọn TuiDocCk thay vì mua loa?
+## ✨ Key Highlights / Điểm nổi bật
 
-Tận dụng ngay chiếc điện thoại Android đang dùng (hoặc một máy Android cũ kết nối loa Bluetooth tại quầy), TuiDocCk khắc phục toàn bộ nhược điểm trên:
+- **3-Layer Anti-Fraud Audio / Chống lừa đảo loa giả 3 lớp:** Speaks your custom shop passcode before or after the amount, appends the live device timestamp, and uses your chosen system voice to block pre-recorded fake payment audio. *(Đọc kèm mật mã riêng của quán trước hoặc sau số tiền, chèn giờ thực tế trên máy thu ngân và dùng giọng đọc hệ thống tùy chọn để chặn đứng chiêu trò bật file ghi âm giả.)*
+  
+- **Custom Chime Alerts / 5 kiểu chuông báo trước:** Includes selectable chimes (Tò te, Keng keng, Cồng cồng, Ting tong, or silent) with instant audio preview before announcing incoming money. *(Tích hợp 5 âm báo trước khi đọc tiền vào có nghe thử trực tiếp như Tò te, Keng keng, Cồng cồng, Ting tong hoặc tắt tiếng báo.)*
 
-|Tiêu chí so sánh			|Loa thông báo phần cứng						|TuiDocCk (Lõi Rust)
-| :--- 						| :---:											|---: 
-|Chi phí thiết bị			|300.000đ – 850.000đ (hoặc cọc)					|0 đồng (Cài là chạy)
-|Phí duy trì / Chiết khấu	|50k–99k/tháng hoặc 0,33%–0,88%/đơn				|0 đồng trọn đời — Không chiết khấu
-|Chống lừa đảo loa giả		|❌ Dễ bị làm giả tiếng đọc mặc định			|✅ Tự đặt mật khẩu đọc + Giờ thực tế + Chọn giọng
-|Điều kiện sử dụng			|Cần đạt KPI giao dịch, đăng ký hồ sơ			|Không điều kiện — Không cần đăng ký
-|Hỗ trợ ngân hàng & ví		|Thường cố định 1 ngân hàng / 1 ví				|40+ Ngân hàng & Ví VN cùng lúc (VCB, MB, Tech, BIDV, MoMo, ZaloPay...)
-|Bảo mật & Quyền riêng tư	|Dữ liệu đi qua server trung gian				|Không quyền Internet — Không đọc SMS — 100% Offline trên máy
+- **Smart Rust Parser / Lõi Rust lọc tin chuẩn xác:** Reads incoming transfers immediately while ignoring OTP codes, account numbers, promo ads, and outgoing payments, interrupting old speech when customers pay back-to-back. *(Nhận diện tức thì giao dịch tiền vào, tự loại bỏ mã OTP, số tài khoản, tin quảng cáo, tiền chi ra và tự ngắt câu cũ để đọc ngay đơn mới giờ cao điểm.)*
 
----
+- **Zero-Trust Privacy / Bảo mật tài chính tuyệt đối:** Requires no Internet connection and no SMS access—all notification parsing happens strictly on your device. *(Không xin quyền Internet và không đọc SMS, toàn bộ quá trình phân tích diễn ra cục bộ trên điện thoại, đảm bảo không rò rỉ biến động số dư.)*
 
-🛡️ Điểm "ăn tiền" của kiến trúc TuiDocCk
-
-1. Tuyệt đối an toàn tài chính (Zero-Trust Architecture):
-   
-	• App không xin quyền Internet và không xin quyền đọc SMS. Toàn bộ quá trình bóc tách tin nhắn diễn ra cục bộ trên điện thoại, cam kết không có dữ liệu biến động số dư nào bị gửi ra ngoài.
-
-2. Lõi phân tích viết bằng Rust cực kỳ thông minh:
-   
-	• Đạt 24/24 bài test thực tế với các mẫu thông báo ngân hàng phức tạp nhất.
-
-	• Không đọc nhầm: Tự động loại bỏ mã OTP, số tài khoản, năm trong ngày tháng, tin rác khuyến mãi, quảng cáo hạn mức tín dụng và hóa đơn nhắc nợ chưa thanh toán.
-
-	• Chỉ đọc tiền khách trả (THU VÀO): Mặc định bỏ qua tiền chi ra, giao dịch tra cứu số dư hay lệnh tự động nạp ví của chính chủ quán (có công tắc bật đọc tiền CHI nếu cần).
-	
-	• Ngắt lời thông minh: Khách chuyển khoản liên tiếp giờ cao điểm? App tự ngắt câu cũ để đọc ngay giao dịch mới nhất không độ trễ.
-
-3. Danh mục động banks.json dễ mở rộng:
-   
-	• Nhận diện sẵn hơn 40 ngân hàng và ví điện tử phổ biến tại Việt Nam. Ngay cả với app ngân hàng mới chưa có trong danh sách, cơ chế fallback vẫn bắt chuẩn xác dựa trên ký hiệu tiền tệ (VND/₫) và ngữ cảnh giao dịch.
-
-4. Bất tử dưới nền Android:
-   
-	• Trang bị 4 lớp giữ tiến trình (Foreground Service, tự khởi động lại khi bị vuốt khỏi Recent, Watchdog đánh thức mỗi 4 phút xuyên qua chế độ Doze, và tự chạy lại sau khi khởi động nguồn).
+- **Zero Hardware Cost / Tiết kiệm 100% chi phí:** Eliminates hardware soundbox deposits, 4G SIM fees, monthly subscriptions, and per-transaction commission cuts. *(Không tốn tiền mua hay cọc loa phần cứng, không phí duy trì hàng tháng, không cước SIM 4G và không mất phần trăm chiết khấu trên từng đơn hàng.)*
 
 ---
 
-🚀 Cài đặt & Thiết lập chống lừa đảo trong 60 giây
+## 🚀 Installation Guide / Hướng dẫn cài đặt
+
+1. **Download APK / Tải gói cài đặt:** Grab `tuidocCk.apk` from the **Releases** section on the right sidebar (temporarily pause Play Protect if prompted during sideloading). *(Tải tệp `tuidocCk.apk` tại mục Releases ở cột bên phải; tạm tắt Play Protect 1 phút nếu máy hỏi khi cài tệp ngoài.)*
+   
+2. **Grant Listener Access / Cấp quyền nghe thông báo:** Open the app, tap Notification Access, and enable permission for **TuiDocCk**. *(Mở ứng dụng, nhấn Cấp quyền nghe thông báo và bật cho phép đối với TuiDocCk.)*
+   
+3. **Configure Anti-Fraud Voice / Thiết lập giọng đọc bảo mật:** Turn on amount announcements, enter your custom shop passcode, enable live timestamp reading, and pick your preferred chime and Vietnamese voice. *(Bật đọc to số tiền, nhập câu mật mã riêng của quán, bật đọc kèm giờ thực tế và chọn tiếng chuông cùng giọng đọc ưng ý.)*
+
+4. **Lock Background Process / Khóa chạy nền bất tử:** Disable battery optimization (set to Unrestricted) and lock the app in the Recent Apps screen so Android never closes it. *(Tắt tối ưu hóa pin cho ứng dụng ở mức Không giới hạn và khóa app trong danh sách đa nhiệm để máy luôn chạy ổn định.)*
 
 ---
 
-1. Tải file tuidocCk.apk tại mục Releases. (Tạm tắt Play Protect 1 phút khi cài file APK ngoài, sau đó bật lại bình thường).
+<div align="center">
+  <a href="https://github.com/dinoking-iot/TuiDocCk/releases/latest">
+    <img src="https://img.shields.io/badge/DOWNLOAD_LATEST_APK-GitHub_Releases-2ea44f?style=for-the-badge&logo=github&logoColor=white" alt="Download Latest APK" />
+  </a>
+</div>
 
-   https://github.com/dinoking-iot/TuiDocCk/releases/tag/tuidocCK3.13.21
-   
-2. Mở app \(\rightarrow \) Bấm Cấp quyền nghe thông báo và gạt bật cho TuiDocCk.
-   
-3. Bật công tắc Đọc to số tiền, chỉnh tốc độ giọng đọc (mặc định 1,0x).
-   
-4. Tại mục Lời đọc thêm, giờ nhận & giọng đọc:
-   
-	• Bật Đọc kèm lời tự nhập và gõ cụm từ riêng của quán (ví dụ: "Chào sếp"), chọn Đọc TRƯỚC hoặc Đọc SAU số tiền.
+---
 
-	• Bật Đọc kèm giờ thực tế của máy và chọn Giọng đọc tiếng Việt ưng ý.
+## 🤝 Community & Feedback / Cộng đồng & Phản hồi
 
-5. Bấm "Tắt tối ưu pin cho app" (chọn Không giới hạn) và khóa app trong danh sách đa nhiệm để máy không tự tắt app khi chạy nền.
+- **Developer / Tác giả:** dinoking
+  
+- **Issue Reports / Báo cáo sự cố:** Open a ticket in the **Issues** tab on GitHub to request new bank formats or share feedback from your shop. *(Tạo báo cáo tại mục Issues trên GitHub để yêu cầu thêm định dạng ngân hàng mới hoặc góp ý trải nghiệm thực tế tại quán.)*
 
-![Mô tả ảnh](tuidocck1.png)
-![Mô tả ảnh](tuidocck2.png)
+---
+
+*If you find this project helpful, please click **Star** at the top to support future updates! / Nếu thấy dự án hữu ích, hãy nhấn **Star** ở góc trên để ủng hộ các bản cập nhật tiếp theo!*
