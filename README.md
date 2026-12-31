@@ -21,7 +21,6 @@
 <img src="./1.png" width="300" alt="TuiDocCk Screenshot 1" />
 
 <img src="./2.png" width="300" alt="TuiDocCk Screenshot 2" />
-<img src="./3.png" width="300" alt="TuiDocCk Screenshot 3" />
 
 </p>
 
