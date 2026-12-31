@@ -4,8 +4,8 @@
 <img src="https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Platform" />
 <img src="https://img.shields.io/badge/Core-Rust_JNI-DEA584?style=for-the-badge&logo=rust&logoColor=white" alt="Core" />
 <img src="https://img.shields.io/github/v/release/dinoking-iot/TuiDocCk?style=for-the-badge&label=Version&color=blue&display_name=release" alt="Version" />
-<img src="https://+img.shields.io/badge/Privacy-No_SMS_%2B_Sanitized_Logs-brightgreen?style=for-the-badge" alt="Privacy" />
-<img src="https://+img.shields.io/badge/Tests-32_Rust_Tests-orange?style=for-the-badge" alt="Tests" />
+<img src="https://img.shields.io/badge/Privacy-No_SMS_%2B_Sanitized_Logs-brightgreen?style=for-the-badge" alt="Privacy" />
+<img src="https://img.shields.io/badge/Tests-32_Rust_Tests-orange?style=for-the-badge" alt="Tests" />
 </p>
 </div>
 
